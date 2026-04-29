@@ -9,7 +9,7 @@ def run_pipeline():
     try:
         # 2. Leitura do arquivo CSV
         print("Lendo dados do CSV...")
-        df = pd.read_csv('IOT-temp.csv')
+        df = pd.read_csv('data/IOT-temp.csv')
 
         # 3. Processamento Simples (Opcional, mas bom para o pipeline)
         # Convertendo a coluna de data para o formato datetime do Pandas
